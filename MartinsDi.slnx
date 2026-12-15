@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="MartinsDi.Example/MartinsDi.Example.csproj" />
+  <Project Path="MartinsDi.Package/MartinsDi.Package.csproj" />
   <Project Path="MartinsDi.SourceGenerator/MartinsDi.SourceGenerator.csproj" />
   <Project Path="MartinsDi/MartinsDi.csproj" />
 </Solution>
