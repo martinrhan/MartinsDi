@@ -1,5 +1,5 @@
 ﻿using MartinsDi;
-using MartinsDi.Logging;
+using MartinsLog;
 
 Global.Context.Add(new ConsoleLogger().DefaultFormatter(log => "Global Logging"));
 ModuleA moduleA = new ModuleA();
